@@ -1,133 +1,107 @@
-<div align="center">
+ <div align="center">
 
 # 👋 Hi, I'm Devendra Rai
 
-### 💻 Full Stack Web Developer
+### 🚀 Full-Stack Developer | Software Developer
 
-<img src="https://github.com/Devendra-63921.png" width="180" height="180">
+<img src="https://github.com/Devendra-63921.png" width="160" height="160" />
 
-<br>
+<br/>
 
-**Full Stack Developer**
+**Building practical web applications and continuously improving my development skills.**
 
-<br>
+<img src="https://komarev.com/ghpvc/?username=Devendra-63921&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 
-<img src="https://komarev.com/ghpvc/?username=Devendra-63921&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views">
-
-</div>
-
----
-
-## 🚀 About Me
-
-<div align="center">
-
-| 💻 **Developer** | 🌱 **Learning** | 🚀 **Building** |
-|:---:|:---:|:---:|
-| Full Stack Web Developer | Improving my development skills | Practical real-world projects |
-
-</div>
-
-<br>
-
-> 💻 I enjoy building web applications and learning new technologies.  
-> 🌱 Currently improving my frontend and backend development skills.  
-> 🚀 I believe in learning by building.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=c" width="55">
-<br><b>C</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=cpp" width="55">
-<br><b>C++</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=html" width="55">
-<br><b>HTML</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=css" width="55">
-<br><b>CSS</b>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=javascript" width="55">
-<br><b>JavaScript</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=react" width="55">
-<br><b>React</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=express" width="55">
-<br><b>Express.js</b>
-</td>
-
-<td align="center" width="120">
-⭐
-<br><b>Learning</b>
-</td>
-
-</tr>
-</table>
+[![GitHub](https://img.shields.io/badge/GitHub-Devendra--63921-181717?style=for-the-badge&logo=github)](https://github.com/Devendra-63921)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/devendra-rai-5459aa327/)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 👨‍💻 About Me
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Devendra-63921&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devendra-63921&layout=compact&theme=tokyonight&hide_border=true" width="40%">
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Devendra-63921&theme=tokyonight&hide_border=true" width="60%">
-
-</div>
+- 🎓 Computer Science Engineering student at **SVIET**.
+- 💻 Aspiring **Full-Stack Developer** with hands-on project experience.
+- 🌐 Interested in developing scalable and responsive web applications.
+- ⚙️ Experienced with frontend development, backend APIs, and database integration.
+- 🧠 Strengthening my foundation in Data Structures, Algorithms, and OOP.
+- 🚀 Believe in learning by building real-world projects.
+- 🎯 Goal: Become a skilled Software Engineer and Full-Stack Developer.
 
 ---
 
-## 📈 My GitHub Journey
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devendra-63921&theme=tokyo-night&hide_border=true" width="95%">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript&theme=dark" />
 
 </div>
 
----
+### 🎨 Frontend Development
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile! ✨
-
-**Let's connect, learn and build something amazing together. 🚀**
+<img src="https://skillicons.dev/icons?i=html,css,js,react,reactnative,expo&theme=dark" />
 
 </div>
+
+- HTML5, CSS3, JavaScript (ES6+)
+- React.js
+- React Native
+- Expo
+- Responsive Web Design
+- Component-Based Architecture
+- Frontend and Backend Integration
+
+### ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&theme=dark" />
+
+</div>
+
+- Node.js
+- Express.js
+- Python
+- FastAPI
+- RESTful API Development
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- Middleware and API Integration
+- Backend Architecture
+
+### 🗄️ Database & Storage
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" />
+
+</div>
+
+- MongoDB
+- PostgreSQL
+- MySQL
+- SQL
+- SQLAlchemy
+- Database Design and Management
+- Joins and Subqueries
+
+### 🔐 Authentication & Security
+
+- JSON Web Token (JWT)
+- Role-Based Access Control (RBAC)
+- Password Hashing
+- Refresh Token Rotation
+- Authentication and Authorization
+- API Security Fundamentals
+
+### 🧰 Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,post
