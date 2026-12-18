@@ -1,191 +1,137 @@
-&#x20;\<div align="center">
+# 👋 Hi, I'm Devendra Rai
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=DEVENDRA%20RAI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:4776E6\&height=220\&section=header\&text=DEVENDRA%20RAI\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer\&descSize=17\&descAlignY=58\&animation=fadeIn)" width="100%" />
+### Full-Stack Developer | Software Engineer
 
-\<a href="[https://github.com/Devendra-63921](https://github.com/Devendra-63921)">
-\<img src="[https://github.com/Devendra-63921.png](https://github.com/Devendra-63921.png)" width="145" height="145" style="border-radius:50%;" />
-\</a>
+**Building practical applications. Solving problems. Learning every day.**
 
-### Building ideas into functional digital experiences.
-
-\<p>
-\<a href="[https://github.com/Devendra-63921](https://github.com/Devendra-63921)">\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />\</a>
-\<a href="[https://www.linkedin.com/in/devendra-rai-5459aa327/](https://www.linkedin.com/in/devendra-rai-5459aa327/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
-\<img src="[https://komarev.com/ghpvc/?username=Devendra-63921&style=for-the-badge&color=4776E6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Devendra-63921\&style=for-the-badge\&color=4776E6\&label=PROFILE+VIEWS)" />
-\</p>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Devendra--63921-181717?style=flat-square&logo=github)](https://github.com/Devendra-63921)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/devendra-rai-5459aa327/)
+![Profile Views](https://komarev.com/ghpvc/?username=Devendra-63921&style=flat-square&color=blue)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Devendra Rai**, a Computer Science Engineering student and aspiring Full-Stack Developer passionate about building practical, user-focused applications.
+Hi! I'm **Devendra Rai**, a Computer Science Engineering student at SVIET and an aspiring Full-Stack Developer.
 
-- 💻 Developing full-stack web and mobile applications.
-- ⚡ Working with the MERN stack and Python-based backend development.
-- 🗄️ Interested in database design, API development, and application architecture.
-- 🔐 Implementing secure authentication and authorization systems.
-- 🧠 Continuously improving my problem-solving, DSA, and OOP fundamentals.
-- 🚀 Focused on building projects that solve real-world problems.
+I enjoy developing web and mobile applications, designing backend systems, working with databases, and turning ideas into practical software solutions.
 
-**My approach:** Learn by building, improve through practice, and turn ideas into working solutions.
+- 💻 Interested in Full-Stack Web Development.
+- ⚡ Working with MERN Stack and Python-based backend development.
+- 🗄️ Interested in database design and REST API development.
+- 🔐 Learning secure authentication and application architecture.
+- 🧠 Strengthening my DSA, Java, and OOP fundamentals.
+- 🚀 Passionate about building real-world projects.
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
 ### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,javascript](https://skillicons.dev/icons?i=c,cpp,java,python,javascript)" />
-\</p>
+`C` `C++` `Java` `Python` `JavaScript`
 
 ### Frontend Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,reactnative,expo](https://skillicons.dev/icons?i=html,css,js,react,reactnative,expo)" />
-\</p>
+`HTML5` `CSS3` `JavaScript` `React.js` `React Native` `Expo`
 
 ### Backend Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,python,fastapi](https://skillicons.dev/icons?i=nodejs,express,python,fastapi)" />
-\</p>
+`Node.js` `Express.js` `Python` `FastAPI` `REST APIs`
 
 ### Databases
+`MongoDB` `PostgreSQL` `MySQL` `SQL` `SQLAlchemy`
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql](https://skillicons.dev/icons?i=mongodb,postgres,mysql)" />
-\</p>
+### Authentication & Security
+`JWT Authentication` `RBAC` `Password Hashing` `Authorization`
 
-### Developer Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker)" />
-\</p>
-
-### Additional Technical Knowledge
-
-| Category        | Skills                                               |
-| --------------- | ---------------------------------------------------- |
-| Backend         | REST APIs, Middleware, Backend Architecture          |
-| Security        | JWT, RBAC, Password Hashing, Authentication          |
-| Database        | SQL, Joins, Subqueries, SQLAlchemy                   |
-| Development     | Responsive Design, API Integration, Git              |
-| CS Fundamentals | DSA, OOP, DBMS, Operating Systems, Computer Networks |
+### Developer Tools
+`Git` `GitHub` `VS Code` `Postman` `Swagger / OpenAPI` `Render` `Vercel`
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. MotherCare AI
+### 1. MotherCare AI – Pregnancy Care Application
 
-**AI-Powered Pregnancy Care Application**
-
-\<sub>React Native · Expo · Python · FastAPI\</sub>
+**Technologies:** React Native, Expo, Python, FastAPI
 
 - Developed a pregnancy care application focused on maternal and fetal health monitoring.
-- Implemented pregnancy tracking, medical report analysis, and medicine reminder features.
-- Worked on an SOS feature for emergency contact alerts and current location sharing.
+- Implemented pregnancy tracking, medical report analysis, and medicine reminders.
+- Worked on an SOS feature for emergency contact alerts and location sharing.
 
-### 02. Utility Monitoring Dashboard
+### 2. Utility Monitoring Dashboard
 
-**Full-Stack Monitoring & Management Platform**
+**Technologies:** React.js, FastAPI, Python, PostgreSQL, SQLAlchemy
 
-\<sub>React.js · FastAPI · Python · PostgreSQL · SQLAlchemy\</sub>
-
-- Developed a centralized monitoring dashboard with role-based access control and interactive analytics.
+- Developed a full-stack monitoring dashboard with role-based access control and centralized management.
 - Designed a five-layer backend architecture using FastAPI, SQLAlchemy, and PostgreSQL.
 - Implemented JWT authentication, password hashing, and refresh token rotation.
 
-### 03. GeoStrata
+### 3. GeoStrata – Geospatial Analysis Platform
 
-**Geospatial Analysis & Supply Chain Risk Platform**
-
-\<sub>Python · NLP · Geospatial Visualization\</sub>
+**Technologies:** Python, Geospatial Visualization
 
 - Worked on a geospatial analysis platform focused on supply chain risk analysis.
-- Explored predictive analytics and data-driven insights.
-- Worked with geospatial visualization and information analysis.
+- Explored geographical data visualization and information analysis.
+- Focused on presenting data-driven insights.
 
-### 04. E-Commerce Mobile Application
+### 4. E-Commerce Mobile Application
 
-**Full-Stack Mobile Application**
+**Technologies:** React Native, Expo, Node.js, Express.js, MongoDB
 
-\<sub>React Native · Expo · Node.js · Express.js · MongoDB\</sub>
-
-- Explored full-stack mobile application development.
-- Worked on frontend and backend integration.
-- Focused on product management, API communication, and database integration.
+- Worked on full-stack mobile application development.
+- Integrated frontend components with backend APIs.
+- Explored product management and database integration.
 
 ---
 
-## 🧠 Core Computer Science
+## 🧠 Computer Science Fundamentals
 
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/DSA-Problem%20Solving-2563EB?style=for-the-badge](https://img.shields.io/badge/DSA-Problem%20Solving-2563EB?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/OOP-Programming-7C3AED?style=for-the-badge](https://img.shields.io/badge/OOP-Programming-7C3AED?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/DBMS-Database-0891B2?style=for-the-badge](https://img.shields.io/badge/DBMS-Database-0891B2?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/OS-Operating%20Systems-059669?style=for-the-badge](https://img.shields.io/badge/OS-Operating%20Systems-059669?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/CN-Computer%20Networks-D97706?style=for-the-badge](https://img.shields.io/badge/CN-Computer%20Networks-D97706?style=for-the-badge)" />
-
-\</div>
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Devendra-63921&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Devendra-63921\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Devendra-63921&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Devendra-63921\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=Devendra-63921&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Devendra-63921\&theme=tokyonight\&hide_border=true)" width="70%" />
-
-\</div>
+- Data Structures and Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- SQL and Database Queries
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Statistics
 
-\<div align="center">
+Explore my GitHub activity and repositories:
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Devendra-63921&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Devendra-63921\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
-
-\</div>
+- [GitHub Overview](https://github.com/Devendra-63921)
+- [My Repositories](https://github.com/Devendra-63921?tab=repositories)
+- [Contribution History](https://github.com/Devendra-63921?tab=overview)
 
 ---
 
-## 🌱 Currently Improving
+## 🌱 Currently Learning
 
-- Advanced JavaScript and React.js
-- MERN Stack Development
-- Backend Architecture and REST API Development
-- Java Programming and Data Structures
-- SQL and Database Management
+- Advanced JavaScript
+- React.js and MERN Stack
+- Backend Architecture
+- Java Programming
+- Data Structures and Algorithms
+- Database Management
 - Clean Code and Software Engineering Practices
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-\<div align="center">
+| Platform | Link |
+|---|---|
+| GitHub | [Devendra-63921](https://github.com/Devendra-63921) |
+| LinkedIn | [Connect with me](https://www.linkedin.com/in/devendra-rai-5459aa327/) |
 
-\<a href="[https://github.com/Devendra-63921](https://github.com/Devendra-63921)">
-\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)" />
-\</a>
+---
 
-\<a href="[https://www.linkedin.com/in/devendra-rai-5459aa327/](https://www.linkedin.com/in/devendra-rai-5459aa327/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-\</a>
+<div align="center">
 
-\<br/>\<br/>
+### 💡 Code. Learn. Build. Repeat.
 
-### "Great software is built one line of code at a time."
+**Thanks for visiting my profile!**
 
-**Thanks for visiting my profile! ⭐**
+*Always learning, always building.* 
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4776E6,50:243B55,100:141E30\&height=110\&section=footer)" width="100%" />
-
-\</div>
+</div>
